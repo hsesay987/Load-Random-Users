@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Random Users</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="materialize.min.css">
+    <style>
+        body {
+            background-color: #f4f4f4;
+        }
+        .user-image {
+            border-radius: 50%;
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            margin: 10px auto;
+            display: block;
+        }
+        .card-content p {
+            margin: 4px 0;
+        }
+        .centered-btn {
+            text-align: center;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h4 class="center-align">Random Users</h4>
+    <div class="row" id="user_cards"></div>
+    <div class="centered-btn">
+        <button id="load_more" class="btn waves-effect waves-light teal">
+            Load More
+            <i class="material-icons right">refresh</i>
+        </button>
+    </div>
+</div>
+
+<script src="random_user.js"></script>
+</body>
+</html>
